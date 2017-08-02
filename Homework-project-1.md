@@ -1,5 +1,6 @@
-For this homework we chose the California Housing Prices dataset from the StatLib repository2 (see Figure 2-1). This dataset was based on data from the 1990 California census. 
+For this homework we chose the California Housing Prices dataset from the StatLib repository2  This dataset was based on data from the 1990 California census. 
 
+![califirnia housing prices](https://github.com/nuaany-ai-group/meetups/blob/master/caHousingPrices.png)
 
 ## The Big Picture
 
