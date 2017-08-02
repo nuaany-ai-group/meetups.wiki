@@ -10,6 +10,6 @@ Your model should learn from this data and be able to predict the median housing
 
 ## What Is It For
 
-Your model’s output (a prediction of a district’s median housing price) will be fed to another Machine Learning system (see Figure 2-2), along with many other signals.3 This downstream system will determine whether it is worth investing in a given area or not. Getting this right is critical, as it directly affects revenue.
+Your model’s output (a prediction of a district’s median housing price) will be fed to another Machine Learning system (see as below), along with many other signals.3 This downstream system will determine whether it is worth investing in a given area or not. Getting this right is critical, as it directly affects revenue.
 
 ![](https://github.com/nuaany-ai-group/meetups/blob/master/flow.png)
