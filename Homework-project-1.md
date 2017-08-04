@@ -17,7 +17,7 @@ Your model’s output (a prediction of a district’s median housing price) will
 
 Here is the Python function to fetch the data to start with:
 
-'''
+```
 import os
 import tarfile
 from six.moves import urllib
@@ -34,4 +34,4 @@ def fetch_housing_data(housing_url=HOUSING_URL, housing_path=HOUSING_PATH):
     housing_tgz = tarfile.open(tgz_path)
     housing_tgz.extractall(path=housing_path)
     housing_tgz.close()
-'''
+```
